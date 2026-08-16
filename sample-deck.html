@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI HTML Slide Example — Last-mile polish</title>
+    <style>
+      :root {
+        color: #eaf2ee;
+        background: #17251f;
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      main { display: grid; gap: 28px; padding: 28px; }
+      .slide {
+        aspect-ratio: 16 / 9;
+        min-height: 420px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: clamp(30px, 6vw, 72px);
+        border: 1px solid rgba(234, 242, 238, 0.2);
+        border-radius: 28px;
+        background: linear-gradient(140deg, #213c31, #17251f 62%, #102018);
+      }
+
+      .slide:nth-child(2) { background: linear-gradient(140deg, #e9eee8, #bad2bf); color: #18251f; }
+      .slide:nth-child(3) { background: linear-gradient(140deg, #29332d, #111815); }
+      .eyebrow { margin: 0; color: #9fd0ad; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+      .slide:nth-child(2) .eyebrow { color: #356544; }
+      h1, h2 { max-width: 850px; margin: 18px 0; font-size: clamp(2.4rem, 6vw, 5.8rem); line-height: 0.98; letter-spacing: -0.055em; }
+      h2 { font-size: clamp(2.1rem, 5vw, 4.7rem); }
+      p { max-width: 700px; margin: 0; font-size: clamp(1rem, 1.8vw, 1.35rem); line-height: 1.5; }
+      .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+      .chip { padding: 10px 14px; border: 1px solid currentColor; border-radius: 999px; font-size: 0.9rem; }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+      .card { min-height: 130px; padding: 18px; border-radius: 20px; background: rgba(255,255,255,0.12); }
+      .slide:nth-child(2) .card { background: rgba(23, 50, 35, 0.1); }
+      .card strong { display: block; font-size: 1.1rem; margin-bottom: 10px; }
+      @media (max-width: 700px) { main { padding: 12px; } .slide { min-height: 0; } .grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="slide" data-slide aria-label="Opening slide">
+        <div>
+          <p class="eyebrow">AI draft · human polish</p>
+          <h1>The deck is nearly done. The details still matter.</h1>
+          <p>Use this sample to test a final editing pass: correct a title, tighten a paragraph, or adjust the last visual detail before presenting.</p>
+        </div>
+        <div class="chips"><span class="chip">Single-file HTML</span><span class="chip">No external assets</span><span class="chip">16:9</span></div>
+      </section>
+
+      <section class="slide" data-slide aria-label="Editing choices slide">
+        <div>
+          <p class="eyebrow">A small edit should stay small</p>
+          <h2>Keep the useful draft. Fix the one thing that is off.</h2>
+        </div>
+        <div class="grid">
+          <div class="card"><strong>Copy</strong><span>Replace a line that wraps too early.</span></div>
+          <div class="card"><strong>Image</strong><span>Insert a local visual for the final handoff.</span></div>
+          <div class="card"><strong>Order</strong><span>Move one page without rebuilding the deck.</span></div>
+        </div>
+      </section>
+
+      <section class="slide" data-slide aria-label="Handoff slide">
+        <div>
+          <p class="eyebrow">Portable handoff</p>
+          <h2>Export one clean HTML deck when the final review is complete.</h2>
+          <p>The sample is intentionally plain: it is a safe, dependency-free file for testing visual editing tools or presentation workflows.</p>
+        </div>
+        <p>Example asset for AI HTML Slide Editor</p>
+      </section>
+    </main>
+  </body>
+</html>
